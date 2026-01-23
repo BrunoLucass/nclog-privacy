@@ -5,7 +5,7 @@ Last updated: January 2026
 This Privacy Policy describes how NCLOG (“we”, “our”, or “us”) collects, uses, stores, and protects personal data through its mobile applications and web systems.
 
 This policy applies to the following applications:
-	•	NCLOG Motorista
+	•	NCLOG Voucher
 	•	NCLOG Taxiamento
 	•	NCLOG Abastecimento
 	•	Other internal NCLOG operational systems
